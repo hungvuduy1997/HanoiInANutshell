@@ -131,7 +131,7 @@ function getSpectralGradientColor(percent, mode) {
 
 // Global color resolution engine
 export function getColorForValue(theme, value, mode) {
-  const fallbackColor = mode === 'dark' ? 'hsl(0, 0%, 20%)' : 'hsl(0, 0%, 70%)';
+  const fallbackColor = mode === 'dark' ? 'hsl(0, 0%, 60%)' : 'hsl(0, 0%, 70%)';
   if (!theme) return fallbackColor;
 
   if (theme.ranks && theme.ranks.length > 0) {
